@@ -6,9 +6,10 @@ available at the time, earn a higher **net-of-cost Sharpe ratio** than passive i
 models? Out-of-sample window: **January 1950 - September 2026 (921 months)**, annual walk-forward retraining.
 
 ## Run it
-* **Colab / Jupyter:** open `capstone_sector_rotation.ipynb`, upload the `data/` folder next to it, `Runtime > Run all` (about 1.5 minutes on Colab).
-  If `data/` is missing, the notebook tries to download the files from the Kenneth French Data Library instead.
+* **Colab:** [open the notebook in Colab](https://colab.research.google.com/github/nmouawadIE/ml-sector-rotation/blob/main/capstone_sector_rotation.ipynb), then `Runtime > Run all` (about 1.5 minutes).
+  If `data/` is not next to the notebook, it fetches the same pinned snapshot from this repository; only if that fails does it download the files from the Kenneth French Data Library (a different data vintage).
   The last cell has a switch (`DOWNLOAD_OUTPUTS_ZIP`) that downloads the whole `outputs` folder from Colab as one zip file.
+* **Jupyter / local:** clone the repository (or download the zip) and run the notebook from the repository folder.
 * **The files in `outputs/` were produced by running this notebook in Google Colab**; the library versions of that run are in `outputs/environment.txt`.
 * **Local script:** `pip install -r requirements.txt && python capstone_sector_rotation.py`
 * Outputs: `outputs/tables/*.csv`, `outputs/figures/*.png`, `outputs/results.json` (every number quoted in the manuscript).

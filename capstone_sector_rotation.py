@@ -63,6 +63,7 @@ CFG = dict(
 )
 FRENCH = "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/"
 IND_ZIP, FAC_ZIP = "10_Industry_Portfolios_CSV.zip", "F-F_Research_Data_Factors_CSV.zip"
+SNAPSHOT_URL = "https://raw.githubusercontent.com/nmouawadIE/ml-sector-rotation/main/data/"   # pinned snapshot in the public repository
 
 DATA, OUT = Path("data"), Path("outputs")
 (OUT / "tables").mkdir(parents=True, exist_ok=True)
@@ -111,6 +112,19 @@ def download_french():
 
 def load_data():
     ind_p, fac_p = DATA / "ind10_vw_monthly.csv", DATA / "ff3_monthly.csv"
+    if not CFG["refresh_from_web"] and not (ind_p.exists() and fac_p.exists()):
+        # Notebook opened without the repository's data/ folder (for example straight from GitHub into Colab):
+        # fetch the same pinned snapshot from the public repository, so the results stay identical.
+        print("data/ not found next to the notebook: fetching the pinned snapshot from GitHub ...")
+        try:
+            DATA.mkdir(exist_ok=True)
+            for p in (ind_p, fac_p):
+                p.write_bytes(urllib.request.urlopen(SNAPSHOT_URL + p.name, timeout=60).read())
+        except Exception as err:
+            print("Could not fetch the snapshot from GitHub:", err)
+            for p in (ind_p, fac_p):
+                if p.exists():
+                    p.unlink()
     if CFG["refresh_from_web"] or not (ind_p.exists() and fac_p.exists()):
         print("Downloading from Kenneth French's data library ...")
         try:
