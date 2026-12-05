@@ -1,0 +1,7 @@
+python 3.13.18
+scikit-learn 1.6.1
+pandas 2.2.3
+numpy 2.4.6
+scipy 1.16.3
+matplotlib 3.10.0
+cpus 2

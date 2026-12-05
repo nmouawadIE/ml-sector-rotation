@@ -1,0 +1,7 @@
+# Exact versions of the Google Colab run that produced the files in outputs/ (see outputs/environment.txt).
+# Install with: pip install -r requirements-reference.txt   (use a Python version these wheels exist for)
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.6.1
+matplotlib==3.10.0

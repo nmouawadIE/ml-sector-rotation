@@ -1,0 +1,685 @@
+{
+  "main": {
+    "GBM (ML)": {
+      "CAGR (net)": 0.14566,
+      "Volatility": 0.16291,
+      "Sharpe (net)": 0.67769,
+      "Sharpe (gross)": 0.72958,
+      "Max drawdown": -0.46116,
+      "Worst month": -0.24804,
+      "Turnover (1-way, p.a.)": 4.23952,
+      "Cost drag (p.a.)": 0.00848
+    },
+    "Ridge (linear)": {
+      "CAGR (net)": 0.14053,
+      "Volatility": 0.16089,
+      "Sharpe (net)": 0.65654,
+      "Sharpe (gross)": 0.69198,
+      "Max drawdown": -0.43733,
+      "Worst month": -0.2487,
+      "Turnover (1-way, p.a.)": 2.84752,
+      "Cost drag (p.a.)": 0.0057
+    },
+    "OLS (linear)": {
+      "CAGR (net)": 0.13938,
+      "Volatility": 0.16333,
+      "Sharpe (net)": 0.6429,
+      "Sharpe (gross)": 0.68085,
+      "Max drawdown": -0.44844,
+      "Worst month": -0.2487,
+      "Turnover (1-way, p.a.)": 3.08401,
+      "Cost drag (p.a.)": 0.00617
+    },
+    "Momentum 12-1": {
+      "CAGR (net)": 0.13802,
+      "Volatility": 0.15846,
+      "Sharpe (net)": 0.64994,
+      "Sharpe (gross)": 0.68231,
+      "Max drawdown": -0.42302,
+      "Worst month": -0.24804,
+      "Turnover (1-way, p.a.)": 2.56531,
+      "Cost drag (p.a.)": 0.00513
+    },
+    "Last-month winners": {
+      "CAGR (net)": 0.13429,
+      "Volatility": 0.15243,
+      "Sharpe (net)": 0.64753,
+      "Sharpe (gross)": 0.75137,
+      "Max drawdown": -0.51964,
+      "Worst month": -0.21203,
+      "Turnover (1-way, p.a.)": 7.92407,
+      "Cost drag (p.a.)": 0.01585
+    },
+    "Equal-weight": {
+      "CAGR (net)": 0.12082,
+      "Volatility": 0.14177,
+      "Sharpe (net)": 0.60078,
+      "Sharpe (gross)": 0.60267,
+      "Max drawdown": -0.48089,
+      "Worst month": -0.2106,
+      "Turnover (1-way, p.a.)": 0.13375,
+      "Cost drag (p.a.)": 0.00027
+    },
+    "Market (VW)": {
+      "CAGR (net)": 0.11651,
+      "Volatility": 0.14933,
+      "Sharpe (net)": 0.55182,
+      "Sharpe (gross)": 0.55182,
+      "Max drawdown": -0.50312,
+      "Worst month": -0.2259,
+      "Turnover (1-way, p.a.)": 0.0,
+      "Cost drag (p.a.)": 0.0
+    }
+  },
+  "oos": {
+    "first": "1950-01",
+    "last": "2026-09",
+    "months": 921
+  },
+  "bootstrap": {
+    "Ridge (linear)": {
+      "Sharpe diff (GBM - bench)": 0.02115,
+      "95% CI low": -0.04428,
+      "95% CI high": 0.08751,
+      "Boot P(diff<=0)": 0.2594
+    },
+    "OLS (linear)": {
+      "Sharpe diff (GBM - bench)": 0.03479,
+      "95% CI low": -0.03144,
+      "95% CI high": 0.10425,
+      "Boot P(diff<=0)": 0.1572
+    },
+    "Momentum 12-1": {
+      "Sharpe diff (GBM - bench)": 0.02775,
+      "95% CI low": -0.04396,
+      "95% CI high": 0.09692,
+      "Boot P(diff<=0)": 0.2292
+    },
+    "Last-month winners": {
+      "Sharpe diff (GBM - bench)": 0.03016,
+      "95% CI low": -0.0811,
+      "95% CI high": 0.13603,
+      "Boot P(diff<=0)": 0.3036
+    },
+    "Equal-weight": {
+      "Sharpe diff (GBM - bench)": 0.07691,
+      "95% CI low": -0.01211,
+      "95% CI high": 0.15805,
+      "Boot P(diff<=0)": 0.0406
+    },
+    "Market (VW)": {
+      "Sharpe diff (GBM - bench)": 0.12587,
+      "95% CI low": 0.03772,
+      "95% CI high": 0.21368,
+      "Boot P(diff<=0)": 0.0048
+    }
+  },
+  "alpha": {
+    "GBM (ML)": {
+      "Alpha (% p.a.)": 2.78149,
+      "t-stat": 4.01164,
+      "Beta Mkt": 0.98619,
+      "Beta SMB": 0.03106,
+      "Beta HML": 0.02652
+    },
+    "Ridge (linear)": {
+      "Alpha (% p.a.)": 2.65174,
+      "t-stat": 3.59941,
+      "Beta Mkt": 0.97293,
+      "Beta SMB": -0.00703,
+      "Beta HML": -0.02703
+    },
+    "OLS (linear)": {
+      "Alpha (% p.a.)": 2.53073,
+      "t-stat": 3.4501,
+      "Beta Mkt": 0.9843,
+      "Beta SMB": -0.00254,
+      "Beta HML": -0.03841
+    },
+    "Momentum 12-1": {
+      "Alpha (% p.a.)": 2.46067,
+      "t-stat": 3.35727,
+      "Beta Mkt": 0.95316,
+      "Beta SMB": 0.00247,
+      "Beta HML": -0.00516
+    },
+    "Last-month winners": {
+      "Alpha (% p.a.)": 2.22485,
+      "t-stat": 2.57847,
+      "Beta Mkt": 0.91547,
+      "Beta SMB": -0.06999,
+      "Beta HML": 0.05175
+    },
+    "Equal-weight": {
+      "Alpha (% p.a.)": 0.37189,
+      "t-stat": 1.20317,
+      "Beta Mkt": 0.94437,
+      "Beta SMB": -0.00854,
+      "Beta HML": 0.104
+    }
+  },
+  "ic": {
+    "GBM (ML)": {
+      "Mean IC": 0.05281,
+      "IC t-stat": 3.93803,
+      "% months IC>0": 54.94028
+    },
+    "Ridge (linear)": {
+      "Mean IC": 0.06356,
+      "IC t-stat": 4.59719,
+      "% months IC>0": 55.70033
+    },
+    "OLS (linear)": {
+      "Mean IC": 0.06469,
+      "IC t-stat": 4.70724,
+      "% months IC>0": 55.91748
+    },
+    "Momentum 12-1": {
+      "Mean IC": 0.05572,
+      "IC t-stat": 3.97128,
+      "% months IC>0": 55.15744
+    },
+    "Last-month winners": {
+      "Mean IC": 0.07418,
+      "IC t-stat": 5.49485,
+      "% months IC>0": 55.91748
+    }
+  },
+  "forecast_accuracy": {
+    "GBM (ML)": {
+      "OOS R2 vs hist. mean (%)": 0.1837,
+      "DM t-stat vs hist. mean": 0.84195,
+      "DM t-stat vs GBM (>0 = GBM better)": NaN
+    },
+    "Ridge (linear)": {
+      "OOS R2 vs hist. mean (%)": 0.4687,
+      "DM t-stat vs hist. mean": 2.22427,
+      "DM t-stat vs GBM (>0 = GBM better)": -1.35393
+    },
+    "OLS (linear)": {
+      "OOS R2 vs hist. mean (%)": 0.43999,
+      "DM t-stat vs hist. mean": 1.68604,
+      "DM t-stat vs GBM (>0 = GBM better)": -1.00449
+    }
+  },
+  "placebo": {
+    "net": {
+      "mean_random": 0.4473879955061447,
+      "p95": 0.5154863450778852,
+      "ml": 0.677690262382345,
+      "ml_percentile": 100.0
+    },
+    "gross": {
+      "mean_random": 0.5578927916836999,
+      "p95": 0.6256172758458086,
+      "ml": 0.7295815362688313,
+      "ml_percentile": 100.0
+    }
+  },
+  "by_period": {
+    "1950s": {
+      "GBM (ML)": 1.5207,
+      "Ridge (linear)": 1.5245,
+      "OLS (linear)": 1.5602,
+      "Momentum 12-1": 1.548,
+      "Last-month winners": 1.6419,
+      "Equal-weight": 1.5451,
+      "Market (VW)": 1.4019
+    },
+    "1960s": {
+      "GBM (ML)": 0.5428,
+      "Ridge (linear)": 0.537,
+      "OLS (linear)": 0.4982,
+      "Momentum 12-1": 0.5149,
+      "Last-month winners": 0.6427,
+      "Equal-weight": 0.4854,
+      "Market (VW)": 0.39
+    },
+    "1970s": {
+      "GBM (ML)": 0.1544,
+      "Ridge (linear)": 0.1182,
+      "OLS (linear)": 0.1415,
+      "Momentum 12-1": 0.0671,
+      "Last-month winners": 0.2086,
+      "Equal-weight": 0.0766,
+      "Market (VW)": 0.0693
+    },
+    "1980s": {
+      "GBM (ML)": 0.5994,
+      "Ridge (linear)": 0.596,
+      "OLS (linear)": 0.5692,
+      "Momentum 12-1": 0.5909,
+      "Last-month winners": 0.7616,
+      "Equal-weight": 0.6152,
+      "Market (VW)": 0.5071
+    },
+    "1990s": {
+      "GBM (ML)": 1.1178,
+      "Ridge (linear)": 1.1333,
+      "OLS (linear)": 1.1243,
+      "Momentum 12-1": 1.0513,
+      "Last-month winners": 1.0151,
+      "Equal-weight": 0.9058,
+      "Market (VW)": 0.9267
+    },
+    "2000s": {
+      "GBM (ML)": 0.1327,
+      "Ridge (linear)": -0.079,
+      "OLS (linear)": -0.115,
+      "Momentum 12-1": 0.0491,
+      "Last-month winners": -0.1166,
+      "Equal-weight": 0.0867,
+      "Market (VW)": -0.1022
+    },
+    "2010s": {
+      "GBM (ML)": 0.8757,
+      "Ridge (linear)": 0.893,
+      "OLS (linear)": 0.9016,
+      "Momentum 12-1": 1.0466,
+      "Last-month winners": 0.872,
+      "Equal-weight": 0.9911,
+      "Market (VW)": 1.0142
+    },
+    "2020s": {
+      "GBM (ML)": 0.9292,
+      "Ridge (linear)": 0.8776,
+      "OLS (linear)": 0.8486,
+      "Momentum 12-1": 0.6985,
+      "Last-month winners": 0.7698,
+      "Equal-weight": 0.6599,
+      "Market (VW)": 0.7323
+    },
+    "1950-1987": {
+      "GBM (ML)": 0.6088,
+      "Ridge (linear)": 0.6192,
+      "OLS (linear)": 0.6125,
+      "Momentum 12-1": 0.5774,
+      "Last-month winners": 0.7243,
+      "Equal-weight": 0.5494,
+      "Market (VW)": 0.4857
+    },
+    "1988-2026": {
+      "GBM (ML)": 0.7403,
+      "Ridge (linear)": 0.6914,
+      "OLS (linear)": 0.6711,
+      "Momentum 12-1": 0.7191,
+      "Last-month winners": 0.581,
+      "Equal-weight": 0.6509,
+      "Market (VW)": 0.616
+    },
+    "Excl. 2020s": {
+      "GBM (ML)": 0.6487,
+      "Ridge (linear)": 0.6314,
+      "OLS (linear)": 0.6201,
+      "Momentum 12-1": 0.649,
+      "Last-month winners": 0.6349,
+      "Equal-weight": 0.5949,
+      "Market (VW)": 0.5318
+    },
+    "Full OOS": {
+      "GBM (ML)": 0.6777,
+      "Ridge (linear)": 0.6565,
+      "OLS (linear)": 0.6429,
+      "Momentum 12-1": 0.6499,
+      "Last-month winners": 0.6475,
+      "Equal-weight": 0.6008,
+      "Market (VW)": 0.5518
+    }
+  },
+  "crises": {
+    "1973-74 bear market": {
+      "GBM (ML)": -0.3808,
+      "Ridge (linear)": -0.3629,
+      "OLS (linear)": -0.3324,
+      "Momentum 12-1": -0.3451,
+      "Last-month winners": -0.3355,
+      "Equal-weight": -0.4088,
+      "Market (VW)": -0.4175
+    },
+    "Oct-1987 crash (Aug-Dec)": {
+      "GBM (ML)": -0.2717,
+      "Ridge (linear)": -0.2765,
+      "OLS (linear)": -0.2641,
+      "Momentum 12-1": -0.2653,
+      "Last-month winners": -0.2065,
+      "Equal-weight": -0.2085,
+      "Market (VW)": -0.2179
+    },
+    "Dot-com bust": {
+      "GBM (ML)": -0.3098,
+      "Ridge (linear)": -0.3916,
+      "OLS (linear)": -0.3951,
+      "Momentum 12-1": -0.307,
+      "Last-month winners": -0.4432,
+      "Equal-weight": -0.235,
+      "Market (VW)": -0.418
+    },
+    "Global financial crisis": {
+      "GBM (ML)": -0.3748,
+      "Ridge (linear)": -0.3606,
+      "OLS (linear)": -0.381,
+      "Momentum 12-1": -0.341,
+      "Last-month winners": -0.448,
+      "Equal-weight": -0.4261,
+      "Market (VW)": -0.4468
+    },
+    "COVID crash (Feb-Apr 2020)": {
+      "GBM (ML)": -0.0331,
+      "Ridge (linear)": -0.0943,
+      "OLS (linear)": -0.0936,
+      "Momentum 12-1": -0.0894,
+      "Last-month winners": -0.0338,
+      "Equal-weight": -0.11,
+      "Market (VW)": -0.0937
+    },
+    "2022 rate shock": {
+      "GBM (ML)": 0.0031,
+      "Ridge (linear)": 0.0738,
+      "OLS (linear)": 0.0381,
+      "Momentum 12-1": 0.0194,
+      "Last-month winners": -0.1711,
+      "Equal-weight": -0.1261,
+      "Market (VW)": -0.1992
+    }
+  },
+  "cost_sensitivity": {
+    "GBM (ML)": {
+      "0 bps": 0.7296,
+      "10 bps": 0.6777,
+      "25 bps": 0.5997,
+      "50 bps": 0.4695,
+      "100 bps": 0.2088
+    },
+    "Ridge (linear)": {
+      "0 bps": 0.692,
+      "10 bps": 0.6565,
+      "25 bps": 0.6033,
+      "50 bps": 0.5144,
+      "100 bps": 0.3365
+    },
+    "OLS (linear)": {
+      "0 bps": 0.6808,
+      "10 bps": 0.6429,
+      "25 bps": 0.5859,
+      "50 bps": 0.4909,
+      "100 bps": 0.3011
+    },
+    "Momentum 12-1": {
+      "0 bps": 0.6823,
+      "10 bps": 0.6499,
+      "25 bps": 0.6013,
+      "50 bps": 0.5201,
+      "100 bps": 0.3574
+    },
+    "Last-month winners": {
+      "0 bps": 0.7514,
+      "10 bps": 0.6475,
+      "25 bps": 0.4916,
+      "50 bps": 0.2315,
+      "100 bps": -0.2868
+    },
+    "Equal-weight": {
+      "0 bps": 0.6027,
+      "10 bps": 0.6008,
+      "25 bps": 0.5979,
+      "50 bps": 0.5932,
+      "100 bps": 0.5838
+    },
+    "Market (VW)": {
+      "0 bps": 0.5518,
+      "10 bps": 0.5518,
+      "25 bps": 0.5518,
+      "50 bps": 0.5518,
+      "100 bps": 0.5518
+    }
+  },
+  "breakeven_bps": {
+    "Momentum 12-1": 24.0,
+    "Last-month winners": 4.0,
+    "Ridge (linear)": 22.0,
+    "OLS (linear)": 34.0,
+    "Equal-weight": 25.0,
+    "Market (VW)": 34.0
+  },
+  "topn_sensitivity": {
+    "top-2": {
+      "GBM (ML)": 0.6121,
+      "Ridge (linear)": 0.6434,
+      "OLS (linear)": 0.634,
+      "Momentum 12-1": 0.6645,
+      "Last-month winners": 0.5771
+    },
+    "top-3": {
+      "GBM (ML)": 0.6777,
+      "Ridge (linear)": 0.6565,
+      "OLS (linear)": 0.6429,
+      "Momentum 12-1": 0.6499,
+      "Last-month winners": 0.6475
+    },
+    "top-4": {
+      "GBM (ML)": 0.6512,
+      "Ridge (linear)": 0.6779,
+      "OLS (linear)": 0.6828,
+      "Momentum 12-1": 0.6856,
+      "Last-month winners": 0.6817
+    },
+    "top-5": {
+      "GBM (ML)": 0.6502,
+      "Ridge (linear)": 0.6807,
+      "OLS (linear)": 0.6865,
+      "Momentum 12-1": 0.6784,
+      "Last-month winners": 0.6626
+    }
+  },
+  "single_signal_ic": {
+    "mom_1": {
+      "Mean IC": 0.07418,
+      "IC t-stat": 5.49485
+    },
+    "mom_3": {
+      "Mean IC": 0.05119,
+      "IC t-stat": 3.73696
+    },
+    "mom_6": {
+      "Mean IC": 0.06064,
+      "IC t-stat": 4.38875
+    },
+    "mom_12_1": {
+      "Mean IC": 0.05572,
+      "IC t-stat": 3.97128
+    },
+    "vol_12": {
+      "Mean IC": -0.00396,
+      "IC t-stat": -0.28491
+    },
+    "xs_rank_mom_12_1": {
+      "Mean IC": 0.05572,
+      "IC t-stat": 3.97128
+    }
+  },
+  "importance": {
+    "xs_rank_mom_12_1": 0.032252,
+    "mom_1": 0.020305,
+    "mkt_ret_12": 0.004157,
+    "vol_12": 0.001287,
+    "mom_6": 0.000777,
+    "mom_3": 0.000412,
+    "mkt_vol_12": 6e-05,
+    "mom_12_1": -0.000409
+  },
+  "partial_dependence": {
+    "xs_rank_mom_12_1": {
+      "x": [
+        0.1,
+        0.19,
+        0.2,
+        0.3,
+        0.37,
+        0.4,
+        0.5,
+        0.55,
+        0.6,
+        0.7,
+        0.73,
+        0.8,
+        0.9,
+        0.91,
+        1.0
+      ],
+      "bps": [
+        -14.836,
+        -15.274,
+        -15.274,
+        -8.393,
+        -8.393,
+        -8.393,
+        -1.427,
+        -1.427,
+        0.636,
+        5.444,
+        5.444,
+        5.444,
+        8.511,
+        8.511,
+        27.423
+      ]
+    },
+    "mom_1": {
+      "x": [
+        -0.1224,
+        -0.0762,
+        -0.0548,
+        -0.0428,
+        -0.0334,
+        -0.0255,
+        -0.0191,
+        -0.0129,
+        -0.0075,
+        -0.0029,
+        0.0022,
+        0.0066,
+        0.0109,
+        0.015,
+        0.0199,
+        0.0245,
+        0.0293,
+        0.0343,
+        0.0396,
+        0.046,
+        0.0526,
+        0.0614,
+        0.0726,
+        0.0912,
+        0.1327
+      ],
+      "bps": [
+        -35.122,
+        -23.142,
+        -6.898,
+        -7.458,
+        -7.458,
+        -7.458,
+        -7.458,
+        -7.458,
+        -8.705,
+        -8.705,
+        -8.605,
+        3.329,
+        3.329,
+        4.488,
+        4.488,
+        4.488,
+        4.488,
+        4.488,
+        12.585,
+        12.771,
+        12.771,
+        12.771,
+        12.664,
+        20.433,
+        21.564
+      ]
+    }
+  },
+  "chosen_hyperparams": {
+    "depth=3,iters=120": 18,
+    "depth=3,iters=40": 15,
+    "depth=2,iters=40": 25,
+    "depth=2,iters=120": 19
+  },
+  "chosen_ridge_penalty": {
+    "100": 9,
+    "10000": 23,
+    "10": 23,
+    "1000": 22
+  },
+  "config": {
+    "end_data": "2026-09",
+    "oos_start": "1950-01",
+    "top_n": 3,
+    "cost_bps": 10,
+    "cost_grid_bps": [
+      0,
+      10,
+      25,
+      50,
+      100
+    ],
+    "top_n_grid": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "cv_block_months": 48,
+    "cv_folds": 3,
+    "hgb_grid": {
+      "max_depth": [
+        2,
+        3
+      ],
+      "max_iter": [
+        40,
+        120
+      ]
+    },
+    "ridge_grid": [
+      10,
+      100,
+      1000,
+      10000
+    ],
+    "hgb_fixed": {
+      "learning_rate": 0.05,
+      "min_samples_leaf": 100,
+      "l2_regularization": 1.0,
+      "early_stopping": false,
+      "random_state": 0
+    },
+    "boot_B": 5000,
+    "boot_block": 12,
+    "nw_lags": 6,
+    "n_random": 1000,
+    "perm_repeats": 3,
+    "seed": 42,
+    "refresh_from_web": false
+  },
+  "data": {
+    "first_month": "1926-07",
+    "last_month": "2026-09",
+    "n_months": 1203,
+    "industries": [
+      "NoDur",
+      "Durbl",
+      "Manuf",
+      "Enrgy",
+      "HiTec",
+      "Telcm",
+      "Shops",
+      "Hlth",
+      "Utils",
+      "Other"
+    ]
+  },
+  "runtime_seconds": 55
+}
